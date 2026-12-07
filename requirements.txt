@@ -1,0 +1,9 @@
+# DrawingsTesseractOCR — зависимости Python
+# Установка:  pip install -r requirements.txt
+# (системный tesseract устанавливается отдельно — см. README.md)
+
+pytesseract==0.3.13
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+Pillow==13.0.0
+pypdfium2==5.15.2

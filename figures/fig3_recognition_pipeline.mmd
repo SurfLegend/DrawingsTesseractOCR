@@ -1,0 +1,11 @@
+%% Рисунок 3. Схема пайплайна распознавания чертежей
+%% Источник: recognition/recognize.py (этапы пайплайна)
+%% Рендер: mermaid live editor -> Export as PNG/SVG, либо mmdc (mermaid-cli)
+flowchart LR
+    A["PDF / JPG / TIF"] --> B["Рендер 300 dpi,<br/>bilateral + sharpen"]
+    B --> C["Deskew,<br/>кроп листа"]
+    C --> D["Детект<br/>спецификации"]
+    D --> E["Поиск зон основной надписи<br/>(120x15, 70x25 мм)"]
+    E --> F["LSTM-распознавание<br/>моделью gost-mixed-long"]
+    F --> G["Нормализация<br/>ВШЛК-кода"]
+    G --> H["Итог: names.txt,<br/>errors.txt, JSON"]

@@ -1,0 +1,8 @@
+%% Рисунок 1. Конвейер дообучения модели gost-mixed-long
+%% Источники: training/train.py (этапы конвейера), training/data/ground_truth (44 294 образца)
+%% Рендер: mermaid live editor -> Export as PNG/SVG, либо mmdc (mermaid-cli)
+flowchart LR
+    A["GT-датасет:<br/>44 294 образца<br/>(.tif + .box + .gt.txt)"] --> B["lstm.train<br/>(по одному .lstmf<br/>на образец)"]
+    B --> C["unicharset<br/>+ combine_lang_model"]
+    C --> D["lstmtraining<br/>100 000 итераций"]
+    D --> E["Финальная модель<br/>gost-mixed-long<br/>BCER 0,234 %"]

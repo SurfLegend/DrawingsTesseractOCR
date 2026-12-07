@@ -1,0 +1,19 @@
+# Не отправлять в build context (образу нужны только recognition/,
+# tessdata/, examples/ и requirements.txt)
+.venv/
+venv/
+DEV/
+.trash/
+training/
+__pycache__/
+*.pyc
+.git/
+output*/
+*.docx
+*.pptx
+
+# чистые сканы и локальные данные не должны попадать в build context
+examples/sample_scans/
+/data/
+out*/
+*.zip

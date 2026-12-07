@@ -1,0 +1,16 @@
+# Запуск без установки Python/Tesseract: docker compose run --rm <сервис>
+services:
+  # Проверка установки на примерах сканов из репозитория (результат в out-check/)
+  check:
+    build: .
+    volumes:
+      - ./out-check:/output
+    command: ["--input", "/app/examples/sample_scans_blurred", "--output", "/output"]
+
+  # Распознавание своих сканов (положите файлы в папку scans/, результат в out/)
+  ocr:
+    build: .
+    volumes:
+      - ./scans:/input
+      - ./out:/output
+    command: ["--input", "/input", "--output", "/output"]
