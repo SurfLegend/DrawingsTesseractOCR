@@ -31,6 +31,7 @@ DrawingsTesseractOCR/
 ├── Dockerfile                     ← образ для Docker (распознавание на любой ОС)
 ├── docker-compose.yml             ← запуск через Docker: сервисы check / ocr
 ├── .dockerignore
+├── LICENSE                        ← лицензия AGPL-3.0
 ├── fonts/
 │   └── ГОСТ тип А.ttf             ← шрифт для генерации данных
 ├── tessdata/
@@ -375,3 +376,14 @@ cp training/data/models/gost-mixed-long-final.traineddata tessdata/gost-mixed-lo
 - Логика распознавания — та же, что в эталонном `6.py` (параллельные зоны,
   детект СП, нормализация ВШЛК), но с параметризацией путей/модели/DPI.
 - Оригиналы с историей версий сохранены локально в `DEV/` (в репозиторий не входят).
+
+---
+
+## Лицензия
+
+Код и материалы проекта распространяются под лицензией
+**GNU Affero General Public License v3.0** (AGPL-3.0) — см. [LICENSE](LICENSE).
+
+Copyright (C) 2026 Igor Khalzev
+
+Используемый движок Tesseract распространяется под лицензией Apache-2.0.
