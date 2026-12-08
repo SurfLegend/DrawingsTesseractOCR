@@ -6,7 +6,10 @@ _private/
 DEV/
 .trash/
 /data/
+examples/
 examples/sample_scans/
+examples/sample_scans_blured/
+figures/_old/
 training/data/ground_truth/
 training/data/models/
 training/data/*/checkpoints/
@@ -19,3 +22,4 @@ __pycache__/
 Thumbs.db
 *.zip
 ~$*
+figures/
